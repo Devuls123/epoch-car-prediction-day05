@@ -86,12 +86,10 @@ The following regression models were developed:
 
 | Model | MAE | MSE | RMSE | R² Score |
 |---|---:|---:|---:|---:|
-| Linear Regression | Add result | Add result | Add result | Add result |
-| Decision Tree | Add result | Add result | Add result | Add result |
-| Random Forest | Add result | Add result | Add result | Add result |
+| Linear Regression | 177557.412991 | 1.500715e+11 | 387390.671474 | 0.800644 |
+| Decision Tree | 121974.603836 | 8.546792e+10 | 292348.977281 | 0.886464 |
+| Random Forest | 99375.945136 | 4.683519e+10 | 216414.397378 | 0.937784 |
 
-> The values above should be replaced with the actual results obtained
-> from the notebook.
 
 ---
 
